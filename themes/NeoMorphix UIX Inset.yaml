@@ -1,5 +1,5 @@
-neumorphix-light-inset:
-  card-mod-theme: neumorphix-light-inset
+NeoMorphix UIX Light Inset:
+  uix-theme: NeoMorphix UIX Light Inset
   ha-card-background: "#e8e8e8"
   primary-background-color: "#f0f0f0"
   secondary-background-color: "#e8e8e8"
@@ -62,21 +62,21 @@ neumorphix-light-inset:
   settings-row-secondary-color: "#5a6070"
   list-item-color: "#2c2f3a"
 
-  card-mod-root-yaml: |
+  uix-root-yaml: |
     .: |
       ha-card[outlined] {
         --ha-card-border-color: #d8d8d8 !important;
         --ha-card-border-width: 1px !important;
       }
-  card-mod-sidebar-yaml: |
+  uix-drawer-yaml: |
     .: |
       .badge {
         background-color: #6c7ae0 !important;
         color: #ffffff !important;
       }
 
-neumorphix-dark-inset:
-  card-mod-theme: neumorphix-dark-inset
+NeoMorphix UIX Dark Inset:
+  uix-theme: NeoMorphix UIX Dark Inset
   ha-card-background: "#1a1e25"
   primary-background-color: "#1e2128"
   secondary-background-color: "#191c22"
@@ -139,21 +139,21 @@ neumorphix-dark-inset:
   settings-row-secondary-color: "#94a3b8"
   list-item-color: "#e2e8f0"
 
-  card-mod-root-yaml: |
+  uix-root-yaml: |
     .: |
       ha-card[outlined] {
         --ha-card-border-color: #3a4055 !important;
         --ha-card-border-width: 1px !important;
       }
-  card-mod-sidebar-yaml: |
+  uix-drawer-yaml: |
     .: |
       .badge {
         background-color: #5de0d8 !important;
         color: #191c22 !important;
       }
 
-neumorphix-claude-inset:
-  card-mod-theme: neumorphix-claude-inset
+NeoMorphix UIX Claude Inset:
+  uix-theme: NeoMorphix UIX Claude Inset
   ha-card-background: "#e5e0db"
   primary-background-color: "#ede8e3"
   secondary-background-color: "#e4ddd7"
@@ -216,13 +216,13 @@ neumorphix-claude-inset:
   settings-row-secondary-color: "#6b5f57"
   list-item-color: "#2d2620"
 
-  card-mod-root-yaml: |
+  uix-root-yaml: |
     .: |
       ha-card[outlined] {
         --ha-card-border-color: #d8d2cc !important;
         --ha-card-border-width: 1px !important;
       }
-  card-mod-sidebar-yaml: |
+  uix-drawer-yaml: |
     .: |
       .badge {
         background-color: #d97757 !important;

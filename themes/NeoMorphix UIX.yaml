@@ -1,5 +1,5 @@
-neumorphix-light:
-  card-mod-theme: neumorphix-light
+NeoMorphix UIX Light:
+  uix-theme: NeoMorphix UIX Light
   ha-card-background: "#f0f0f0"
   primary-background-color: "#f0f0f0"
   secondary-background-color: "#e8e8e8"
@@ -62,13 +62,13 @@ neumorphix-light:
   settings-row-secondary-color: "#5a6070"
   list-item-color: "#2c2f3a"
 
-  card-mod-root-yaml: |
+  uix-root-yaml: |
     .: |
       ha-card[outlined] {
         --ha-card-border-color: #e0e0e0 !important;
         --ha-card-border-width: 1px !important;
       }
-  card-mod-sidebar-yaml: |
+  uix-drawer-yaml: |
     .: |
       .badge {
         background-color: #6c7ae0 !important;
@@ -76,8 +76,8 @@ neumorphix-light:
       }
 
 
-neumorphix-dark:
-  card-mod-theme: neumorphix-dark
+NeoMorphix UIX Dark:
+  uix-theme: NeoMorphix UIX Dark
   ha-card-background: "#262b35"
   primary-background-color: "#1e2128"
   secondary-background-color: "#191c22"
@@ -140,13 +140,13 @@ neumorphix-dark:
   settings-row-secondary-color: "#94a3b8"
   list-item-color: "#e2e8f0"
 
-  card-mod-root-yaml: |
+  uix-root-yaml: |
     .: |
       ha-card[outlined] {
         --ha-card-border-color: #3a4055 !important;
         --ha-card-border-width: 1px !important;
       }
-  card-mod-sidebar-yaml: |
+  uix-drawer-yaml: |
     .: |
       .badge {
         background-color: #5de0d8 !important;
@@ -154,8 +154,8 @@ neumorphix-dark:
       }
 
 
-neumorphix-claude:
-  card-mod-theme: neumorphix-claude
+NeoMorphix UIX Claude:
+  uix-theme: NeoMorphix UIX Claude
   ha-card-background: "#ede8e3"
   primary-background-color: "#ede8e3"
   secondary-background-color: "#e4ddd7"
@@ -218,13 +218,13 @@ neumorphix-claude:
   settings-row-secondary-color: "#6b5f57"
   list-item-color: "#2d2620"
 
-  card-mod-root-yaml: |
+  uix-root-yaml: |
     .: |
       ha-card[outlined] {
         --ha-card-border-color: #d8d2cc !important;
         --ha-card-border-width: 1px !important;
       }
-  card-mod-sidebar-yaml: |
+  uix-drawer-yaml: |
     .: |
       .badge {
         background-color: #d97757 !important;
